@@ -6,7 +6,8 @@
 
 <p align="center"><samp>
 <a href="https://eyver.top/">WEB&nbsp;00:&nbsp;PORTFOLIO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;个人网站<br>
-<a href="https://monad.lat/">APP&nbsp;01:&nbsp;MONAD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;教练&nbsp;PWA
+<a href="https://monad.lat/">APP&nbsp;01:&nbsp;MONAD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;教练&nbsp;PWA<br>
+<a href="https://eyver.top/talktype/">APP&nbsp;02:&nbsp;TALKTYPE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WINDOWS&nbsp;语音输入
 </samp></p>
 
 <p align="center"><sub><samp><a href="https://eyver.top/assets/cv/eyverop-CV-EN.pdf"><b>简历</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:eyverop@gmail.com"><b>邮箱</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyverop/eyverop.github.io/blob/main/marca/manual/manual-zh.pdf"><b>品牌</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README.md"><b>ENGLISH</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README-ES.md"><b>ESPAÑOL</b></a></samp></sub></p>
