@@ -11,7 +11,8 @@
 <a href="https://eyver.top/checkout/">APP&nbsp;03:&nbsp;CHECKOUT</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PUNTO&nbsp;DE&nbsp;VENTA<br>
 <a href="https://eyver.top/keepit/">APP&nbsp;04:&nbsp;KEEPIT</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;EXTENSIÓN&nbsp;DE&nbsp;CHROME<br>
 <a href="https://voicestudioes.web.app/">APP&nbsp;05:&nbsp;VOICE-STUDIO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ESTUDIO&nbsp;DE&nbsp;VOZ<br>
-<a href="https://offtunefm.web.app/">APP&nbsp;06:&nbsp;OFFTUNE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MÚSICA&nbsp;SIN&nbsp;CONEXIÓN
+<a href="https://offtunefm.web.app/">APP&nbsp;06:&nbsp;OFFTUNE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MÚSICA&nbsp;SIN&nbsp;CONEXIÓN<br>
+<a href="https://apple-rebuild.eyverop.workers.dev/">WEB&nbsp;07:&nbsp;APPLE-REBUILD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ESTUDIO&nbsp;DE&nbsp;APPLE.COM
 </samp></p>
 
 <p align="center"><sub><samp><a href="https://eyver.top/assets/cv/eyverop-CV-ES.pdf"><b>CV</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:eyverop@gmail.com"><b>CORREO</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyverop/eyverop.github.io/blob/main/marca/manual/manual-es.pdf"><b>MARCA</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README.md"><b>ENGLISH</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README-ZH.md"><b>中文</b></a></samp></sub></p>
