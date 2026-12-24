@@ -10,7 +10,8 @@
 <a href="https://eyver.top/talktype/">APP&nbsp;02:&nbsp;TALKTYPE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WINDOWS&nbsp;语音输入<br>
 <a href="https://eyver.top/checkout/">APP&nbsp;03:&nbsp;CHECKOUT</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;移动收银<br>
 <a href="https://eyver.top/keepit/">APP&nbsp;04:&nbsp;KEEPIT</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;浏览器扩展<br>
-<a href="https://voicestudioes.web.app/">APP&nbsp;05:&nbsp;VOICE-STUDIO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;语音工作室
+<a href="https://voicestudioes.web.app/">APP&nbsp;05:&nbsp;VOICE-STUDIO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;语音工作室<br>
+<a href="https://offtunefm.web.app/">APP&nbsp;06:&nbsp;OFFTUNE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;离线音乐
 </samp></p>
 
 <p align="center"><sub><samp><a href="https://eyver.top/assets/cv/eyverop-CV-EN.pdf"><b>简历</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:eyverop@gmail.com"><b>邮箱</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyverop/eyverop.github.io/blob/main/marca/manual/manual-zh.pdf"><b>品牌</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README.md"><b>ENGLISH</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README-ES.md"><b>ESPAÑOL</b></a></samp></sub></p>
