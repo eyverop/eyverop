@@ -14,7 +14,8 @@
 <a href="https://offtunefm.web.app/">APP&nbsp;06:&nbsp;OFFTUNE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MÚSICA&nbsp;SIN&nbsp;CONEXIÓN<br>
 <a href="https://apple-rebuild.eyverop.workers.dev/">WEB&nbsp;07:&nbsp;APPLE-REBUILD</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ESTUDIO&nbsp;DE&nbsp;APPLE.COM<br>
 <a href="https://eyver.top/facegate/">APP&nbsp;08:&nbsp;FACEGATE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ACCESO&nbsp;FACIAL<br>
-<a href="https://eyver.top/editstyles/">WEB&nbsp;09:&nbsp;EDITSTYLES</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ESTILOS&nbsp;DE&nbsp;EDICIÓN
+<a href="https://eyver.top/editstyles/">WEB&nbsp;09:&nbsp;EDITSTYLES</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ESTILOS&nbsp;DE&nbsp;EDICIÓN<br>
+<a href="https://eyver.top/telstar/">APP&nbsp;10:&nbsp;TELSTAR</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GPU&nbsp;PARA&nbsp;CLAUDE&nbsp;CODE
 </samp></p>
 
 <p align="center"><sub><samp><a href="https://eyver.top/assets/cv/eyverop-CV-ES.pdf"><b>CV</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:eyverop@gmail.com"><b>CORREO</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyverop/eyverop.github.io/blob/main/marca/manual/manual-es.pdf"><b>MARCA</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README.md"><b>ENGLISH</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README-ZH.md"><b>中文</b></a></samp></sub></p>
