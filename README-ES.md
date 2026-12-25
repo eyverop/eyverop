@@ -17,7 +17,8 @@
 <a href="https://eyver.top/editstyles/">WEB&nbsp;09:&nbsp;EDITSTYLES</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ESTILOS&nbsp;DE&nbsp;EDICIÓN<br>
 <a href="https://eyver.top/telstar/">APP&nbsp;10:&nbsp;TELSTAR</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GPU&nbsp;PARA&nbsp;CLAUDE&nbsp;CODE<br>
 <a href="https://datini.eyverop.workers.dev/">APP&nbsp;11:&nbsp;DATINI</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;EXTRACTOS&nbsp;A&nbsp;EXCEL<br>
-<a href="https://rialto.eyverop.workers.dev/">APP&nbsp;12:&nbsp;RIALTO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RIESGO&nbsp;DE&nbsp;PEDIDOS
+<a href="https://rialto.eyverop.workers.dev/">APP&nbsp;12:&nbsp;RIALTO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RIESGO&nbsp;DE&nbsp;PEDIDOS<br>
+<a href="https://eyver.top/p/skillset/">KIT&nbsp;13:&nbsp;SKILLSET</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SKILLS&nbsp;DE&nbsp;CLAUDE&nbsp;CODE
 </samp></p>
 
 <p align="center"><sub><samp><a href="https://eyver.top/assets/cv/eyverop-CV-ES.pdf"><b>CV</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:eyverop@gmail.com"><b>CORREO</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyverop/eyverop.github.io/blob/main/marca/manual/manual-es.pdf"><b>MARCA</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README.md"><b>ENGLISH</b></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="README-ZH.md"><b>中文</b></a></samp></sub></p>
